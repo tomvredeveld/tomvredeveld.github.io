@@ -12,3 +12,11 @@ usethis::use_git()
 # usethis::use_github() van commit naar repository
 usethis::use_github()
 usethis::gh_token_help()
+
+# Github information
+gitcreds::gitcreds_get() #username + info
+gitcreds::gitcreds_get()$password #volledige passwordinfo.
+
+# Reset credentials
+gitcreds::gitcreds_set()
+
