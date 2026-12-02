@@ -5,3 +5,10 @@ library(usethis)
 
 # Nu omzetten master naar main
 usethis::git_default_branch_rename(from = "master", to = "main")
+
+# Vastzetten van de wijzigingen als commits
+usethis::use_git()
+
+# usethis::use_github() van commit naar repository
+usethis::use_github()
+
