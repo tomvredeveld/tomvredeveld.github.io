@@ -1,6 +1,14 @@
 ---
-title: "tomvredeveld.github.io"
+title: "Tom Vredeveld"
+#image: images/headshot.jpeg
+toc: false
+about: 
+  template: jolla
+  image-shape: round
+  image-width: 17em
 ---
+
+## \# page content excluded for brevity \~
 
 This is a Quarto website.
 
