@@ -5,3 +5,6 @@
 .DS_Store
 .quarto
 temp-code.R
+
+/.quarto/
+**/*.quarto_ipynb
