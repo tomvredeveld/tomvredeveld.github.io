@@ -11,13 +11,6 @@
     "href": "index.html",
     "title": "Tom Vredeveld",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "index.html#page-content-excluded-for-brevity",
-    "href": "index.html#page-content-excluded-for-brevity",
-    "title": "Tom Vredeveld",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Hi\nThis is my personal Quarto website. I’m using it mainly to learn more about git, Github repositories, R and Quarto. Currently, it does not contain much information but check back in the near future!"
   }
 ]
