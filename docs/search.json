@@ -1,16 +1,93 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Software",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Although I am not a programmer by heart, I did create some scripts or applications over the time when doing my research. Also, I sometimes like to use self-made RShiny applications for the courses that I teach, to help students with learning or preparing for exams. Below, you can find a selection and links to GitHub or sites where I host any applications.\nMany of these scripts and tools can be made very swiftly with Generative AI tools these days, but perhaps, they can be of inspiration."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Tom Vredeveld",
     "section": "",
-    "text": "Hi\nThis is my personal Quarto website. I’m using it mainly to learn more about git, Github repositories, R and Quarto. Currently, it does not contain much information but check back in the near future!"
+    "text": "Hi 👋 I am Tom Vredeveld, a physiotherapist, clinical epidemiologist and lecturer from the Netherlands. I work at the Amsterdam University of Applied Sciences and earned my PhD on the topic of Lower Urinary Tract Symptoms as a comorbidity in patients with Low Back Pain. My main interest is in musculoskeletal problems such as low back pain, epidemiology and statistics.\nThis is my personal Quarto website. I’m using it mainly to learn more about git, Github repositories, R and Quarto. In the future, I would also like to use it as a central point to collect information for my students."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Vredeveld, T., Stins, J. F., Van Vliet, A. J., Tuinder, V. C. M., Ramaekers, S. P. J., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2025). Closing the gap while standing still: Clinimetric properties of a low-cost balance platform and a user-friendly app for posturography. PeerJ, 13, e18299. https://doi.org/10.7717/peerj.18299\nVredeveld, T., Ramaekers, S. P. J., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2025). The coexistence of low back pain and lower urinary tract symptoms in men affects physical functioning. Physiotherapy Theory and Practice, 1–15. https://doi.org/10.1080/09593985.2025.2549140"
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "",
+    "text": "Vredeveld, T., Stins, J. F., Van Vliet, A. J., Tuinder, V. C. M., Ramaekers, S. P. J., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2025). Closing the gap while standing still: Clinimetric properties of a low-cost balance platform and a user-friendly app for posturography. PeerJ, 13, e18299. https://doi.org/10.7717/peerj.18299\nVredeveld, T., Ramaekers, S. P. J., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2025). The coexistence of low back pain and lower urinary tract symptoms in men affects physical functioning. Physiotherapy Theory and Practice, 1–15. https://doi.org/10.1080/09593985.2025.2549140"
+  },
+  {
+    "objectID": "publications.html#section-1",
+    "href": "publications.html#section-1",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\nPool-Goudzwaard, A. L., & Vredeveld, T. (2024). Clinimetrics: The International Prostate Symptom Score. Journal of Physiotherapy, 70(1), 69. https://doi.org/10.1016/j.jphys.2023.11.005"
+  },
+  {
+    "objectID": "publications.html#section-2",
+    "href": "publications.html#section-2",
+    "title": "Publications",
+    "section": "2022",
+    "text": "2022\nVredeveld, T., van Benten, E., Beekmans, R. E. P. M., Koops, M. P., Ket, J. C. F., Mollema, J., Ramaekers, S. P. J., Pool, J. J. M., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2022). Reliability and validity of assessment methods available in primary care for bladder outlet obstruction and benign prostatic obstruction in men with lower urinary tract symptoms: A systematic review. BMJ Open, 12(4), e056234. https://doi.org/10.1136/bmjopen-2021-056234"
+  },
+  {
+    "objectID": "publications.html#section-3",
+    "href": "publications.html#section-3",
+    "title": "Publications",
+    "section": "2020",
+    "text": "2020\nRooij, M., Leeden, M., Esch, M., Lems, W. F., Meesters, J. J. L., Peter, W. F., Roorda, L. D., Terbraak, M. S., Vredeveld, T., Vliet Vlieland, T. P. M., & Dekker, J. (2020). Evaluation of an educational course for primary care physiotherapists on comorbidity-adapted exercise therapy in knee osteoarthritis: An observational study. Musculoskeletal Care, 18(2), 122–133. https://doi.org/10.1002/msc.1439\nVredeveld, T., Eberlein, A., Ramaekers, S. P. J., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2020). Barriers and facilitators to ask for lower urinary tract symptoms in people with low back pain and pelvic girdle pain. A qualitative study. Musculoskeletal Science and Practice, 48, 102155. https://doi.org/10.1016/j.msksp.2020.102155"
+  },
+  {
+    "objectID": "publications.html#section-4",
+    "href": "publications.html#section-4",
+    "title": "Publications",
+    "section": "2019",
+    "text": "2019\nvan der Meer, H. A., Visscher, C. M., Vredeveld, T., Nijhuis van der Sanden, M. W., HH Engelbert, R., & Speksnijder, C. M. (2019). The diagnostic accuracy of headache measurement instruments: A systematic review and meta-analysis focusing on headaches associated with musculoskeletal symptoms. Cephalalgia, 39(10), 1313–1332. https://doi.org/10.1177/0333102419840777\nvan der Wurff, P., Vredeveld, T., van de Graaf, C., Jensen, R. K., & Jensen, T. S. (2019). Exploratory study for clinical signs of MODIC changes in patients with low-back pain in the Netherlands armed forces. Chiropractic & Manual Therapies, 27(1), 5. https://doi.org/10.1186/s12998-018-0229-4"
+  },
+  {
+    "objectID": "publications.html#section-5",
+    "href": "publications.html#section-5",
+    "title": "Publications",
+    "section": "2018",
+    "text": "2018\nvan Egmond, M. A., van der Schaaf, M., Vredeveld, T., Vollenbroek-Hutten, M. M. R., van Berge Henegouwen, M. I., Klinkenbijl, J. H. G., & Engelbert, R. H. H. (2018). Effectiveness of physiotherapy with telerehabilitation in surgical patients: A systematic review and meta-analysis. Physiotherapy, 104(3), 277–298. https://doi.org/10.1016/j.physio.2018.04.004"
+  },
+  {
+    "objectID": "publications.html#section-6",
+    "href": "publications.html#section-6",
+    "title": "Publications",
+    "section": "2016",
+    "text": "2016\nSommers, J., Vredeveld, T., Lindeboom, R., Nollet, F., Engelbert, R. H. H., & van der Schaaf, M. (2016). De Morton Mobility Index Is Feasible, Reliable, and Valid in Patients With Critical Illness. Physical Therapy, 96(10), 1658–1666. https://doi.org/10.2522/ptj.20150339"
+  },
+  {
+    "objectID": "publications.html#section-7",
+    "href": "publications.html#section-7",
+    "title": "Publications",
+    "section": "2012",
+    "text": "2012\nVredeveld, T., Teitsma, X. M., Mert, A., & Van der Wurff, P. (2012). Prevalence of Modic Changes in Active Duty Military Men With Lumbar Disk Herniation Who Were Scheduled for Surgery. Journal of Manipulative and Physiological Therapeutics, 35(8), 622–628. https://doi.org/10.1016/j.jmpt.2012.09.007"
+  },
+  {
+    "objectID": "software.html#wii-balance-board-tools-applications",
+    "href": "software.html#wii-balance-board-tools-applications",
+    "title": "Software",
+    "section": "Wii Balance Board tools & applications",
+    "text": "Wii Balance Board tools & applications\nIn 2025, we published a paper on the use of the Wii Balance Board as a possible tool for the measurement of postural control in healthy individuals. The goal was to make the measurement of postural control with force plates easier and more affordable for clinicians in day-to-day practice. This involved using a Wii Balance Board and developing and providing open-source applications to obtain meaningful parameters of postural control.\nYou may find and read the full paper here:\n\nVredeveld, T., Stins, J. F., Van Vliet, A. J., Tuinder, V. C. M., Ramaekers, S. P. J., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2025). Closing the gap while standing still: Clinimetric properties of a low-cost balance platform and a user-friendly app for posturography. PeerJ, 13, e18299. https://doi.org/10.7717/peerj.18299\n\n\nApplication to record the Wii Balance Board data\nAfter establishing a Bluetooth connection with the Wii Balance Board, the next step is to record data. You can find software to do so on a Windows machine in this GitHub repository: https://github.com/tomvredeveld/wii-balance-board-recorder\nProcedures to measure postural control with this software may be found in the PDF manual on GitHub: https://github.com/tomvredeveld/wii-balance-board-recorder/blob/main/Manual%20Wii-Balance-Board-Recorder%20(v1.0.0).pdf\n\n\nApplication to obtain parameters of postural control\nFor many clinicians, using the software to record the data should be feasible. However, afterwards you are presented with a csv data file. This is where things may become tricky: analyzing, writing code, this takes too much time for clinicians.\nTherefore an RShiny application was developed, which is here at this GitHub repository: https://github.com/tomvredeveld/center-of-pressure-analysis-tool.\nTo test the application, you may find it online, here: https://tomvredeveld.shinyapps.io/center-of-pressure-analysis-tool/ Be aware that you upload data to the ‘shinyapps.io’ website, for which I do not hold any responsibility regarding the safety and privacy of your data!\n\n\nPredicted Ellipse Area 95% for R\nDr. P. Schubert and Dr. M. Kirschner wrote about the Predicted Ellipse Area in 2014 in Gait & Posture. The code provided to calculate this meaningful parameter of postural control was written in MatLab code. However, to make it work in the RShiny application, I rewrote the code to work in R. The script can be found here: https://github.com/tomvredeveld/predicted-ellipse-area"
+  },
+  {
+    "objectID": "software.html#wii-balance-board-wbb-tools-applications",
+    "href": "software.html#wii-balance-board-wbb-tools-applications",
+    "title": "Software",
+    "section": "Wii Balance Board (WBB) tools & applications",
+    "text": "Wii Balance Board (WBB) tools & applications\nIn 2025, we published a paper on the use of the Wii Balance Board (WBB) as a possible tool for the measurement of postural control in healthy individuals. The goal was to make the measurement of postural control with force plates easier and more affordable for clinicians in day-to-day practice. This involved using a Wii Balance Board and developing and providing open-source applications to obtain meaningful parameters of postural control.\nYou may find and read the full paper here:\n\nVredeveld, T., Stins, J. F., Van Vliet, A. J., Tuinder, V. C. M., Ramaekers, S. P. J., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2025). Closing the gap while standing still: Clinimetric properties of a low-cost balance platform and a user-friendly app for posturography. PeerJ, 13, e18299. https://doi.org/10.7717/peerj.18299\n\n\nWBB Data Recorder\nAfter establishing a Bluetooth connection with the Wii Balance Board, the next step is to record data. You can find software to do so on a Windows machine in this GitHub repository: https://github.com/tomvredeveld/wii-balance-board-recorder\nProcedures to measure postural control with this software may be found in the PDF manual on GitHub: https://github.com/tomvredeveld/wii-balance-board-recorder/blob/main/Manual%20Wii-Balance-Board-Recorder%20(v1.0.0).pdf\n\n\nParameters of Postural Control Analysis Tool\nFor many clinicians, using the software to record the data should be feasible. However, afterwards you are presented with a csv data file. This is where things may become tricky: analyzing, writing code, this takes too much time for clinicians.\nTherefore an RShiny application was developed, which is here at this GitHub repository: https://github.com/tomvredeveld/center-of-pressure-analysis-tool\nTo test the application, you may find it online, here: https://tomvredeveld.shinyapps.io/center-of-pressure-analysis-tool/ Be aware that you upload data to the ‘shinyapps.io’ website, for which I do not hold any responsibility regarding the safety and privacy of your data!\n\n\nPredicted Ellipse Area 95% for R Script\nDr. P. Schubert and Dr. M. Kirschner wrote about the Predicted Ellipse Area in 2014 in Gait & Posture. The code provided to calculate this meaningful parameter of postural control was written in MatLab code. However, to make it work in the RShiny application, I rewrote the code to work in R. The script can be found here: https://github.com/tomvredeveld/predicted-ellipse-area"
   }
 ]

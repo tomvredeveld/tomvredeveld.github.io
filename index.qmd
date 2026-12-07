@@ -1,13 +1,20 @@
 ---
 title: "Tom Vredeveld"
-#image: images/headshot.jpeg
+image: images/headshot.jpg
 toc: false
 about: 
   template: jolla
   image-shape: round
-  image-width: 17em
+  image-width: 14em
+  links:
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/tomvredeveld/
+    - text: GitHub
+      href: https://github.com/tomvredeveld/
+ #   - text: Email
+  #    href: mailto:test@test.test
 ---
 
-# Hi 
+Hi 👋 I am Tom Vredeveld, a physiotherapist, clinical epidemiologist and lecturer from the Netherlands. I work at the Amsterdam University of Applied Sciences and earned my PhD on the topic of Lower Urinary Tract Symptoms as a comorbidity in patients with Low Back Pain. My main interest is in musculoskeletal problems such as low back pain, epidemiology and statistics.
 
-This is my personal Quarto website. I'm using it mainly to learn more about `git`, Github repositories, `R` and `Quarto`. Currently, it does not contain much information but check back in the near future!
+This is my personal Quarto website. I'm using it mainly to learn more about `git`, Github repositories, `R` and `Quarto`. In the future, I would also like to use it as a central point to collect information for my students.  

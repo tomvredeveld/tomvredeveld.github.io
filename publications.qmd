@@ -1,0 +1,79 @@
+---
+title: "Publications"
+navbar:
+    #align: right
+  left:
+  - text: "Home"
+    file: index.qmd
+language:
+  toc-title: "Publications per year"
+execute:
+  warning: false
+  message: false
+---
+
+```{r publications}
+#| echo: false
+#| output: asis
+
+# Load required libraries
+library(bib2df)
+library(dplyr)
+library(stringr)
+
+#### Better BibTex does not output year and month in curly brackets. Fix this first.
+# Read as raw file
+raw_bib <- readLines("./bibliography/bibliography.bib", warn = FALSE)
+
+# Put year in curly brackets
+raw_bib <- gsub("(year\\s*=\\s*)(\\d+)\\s*(,?)", "\\1{\\2}\\3",
+            raw_bib, ignore.case = TRUE)
+# Put month in curly brackets
+raw_bib <- gsub("(month\\s*=\\s*)(\\w+)\\s*(,?)", "\\1{\\2}\\3",
+            raw_bib, ignore.case = TRUE)
+
+# Write to a new bibliography file (overwriting)
+writeLines(raw_bib, "./bibliography/bibliography.bib")
+
+#### Now, we can start reading the data.
+# Get all publication years for looping and subheadings
+bib <- bib2df("./bibliography/bibliography.bib")
+names(bib) <- tolower(names(bib)) #improve df.
+years <- sort(unique(bib$year), decreasing = TRUE) #check number of years for loop.
+
+# Loop over each year to get the bib entry, transform to html and sort.
+for (yr in years) {
+  
+  # Select publications from the current year
+  bib_year <- bib[bib$year == yr, ]
+  
+  # Convert each row back into an individual .bib entry
+  bib_entries <- lapply(seq_len(nrow(bib_year)),
+                        function(i) {
+                          paste0(capture.output((df2bib(bib_year[i, ]))),
+                            collapse = "")
+  })
+  
+  # Format the bibliography
+  print_bib <- lapply(seq_len(length(bib_entries)),
+                      function(i){
+                        # suppressMessages(
+                          stevemisc::print_refs(
+                            unlist(bib_entries[i]),
+                            csl = "apa.csl",
+                            spit_out = FALSE,
+                            delete_after = FALSE
+                          )})
+  
+  # Join the wrapped lines within each citation into a single string
+  print_bib <- sapply(print_bib, paste, collapse = " ")
+  # Make my name bold per citation
+  print_bib <- str_replace(print_bib, "Vredeveld, T.", "<b>Vredeveld, T.</b>")
+  
+  # Output Year as a H2 subheading
+  cat("\n\n## ", yr, "\n\n", sep = "")
+  
+  # Output references with a breakline in case of multiple bibliographies.
+  cat(paste(print_bib, collapse = "\n\n"), "\n\n")
+}
+```

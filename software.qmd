@@ -1,0 +1,54 @@
+---
+title: "Software"
+format: html
+---
+
+Although I am not a programmer by heart, I did create some scripts or applications
+over the time when doing my research. Also, I sometimes like to use self-made
+RShiny applications for the courses that I teach, to help students with learning
+or preparing for exams. Below, you can find a selection and links to GitHub or sites
+where I host any applications. 
+
+Many of these scripts and tools can be made very swiftly with Generative AI tools these days,
+but perhaps, they can be of inspiration.
+
+## Wii Balance Board (WBB) tools & applications
+In 2025, we published a paper on the use of the Wii Balance Board (WBB) as a possible tool
+for the measurement of postural control in healthy individuals. The goal was to
+make the measurement of postural control with force plates easier and more affordable
+for clinicians in day-to-day practice. This involved using a Wii Balance Board and
+developing and providing open-source applications to obtain meaningful parameters
+of postural control. 
+
+You may find and read the full paper here: 
+
+> <b>Vredeveld, T.</b>, Stins, J. F., Van Vliet, A. J., Tuinder, V. C. M., Ramaekers, S. P. J., Coppieters, M. W., & Pool-Goudzwaard, A. L. (2025). Closing the gap while standing still: Clinimetric properties of a low-cost balance platform and a user-friendly app for posturography. <i>PeerJ</i>, 13, e18299. [https://doi.org/10.7717/peerj.18299](https://doi.org/10.7717/peerj.18299)
+
+### WBB Data Recorder
+After establishing a Bluetooth connection with the Wii Balance Board, the next
+step is to record data. You can find software to do so on a Windows machine in this
+GitHub repository: 
+[https://github.com/tomvredeveld/wii-balance-board-recorder](https://github.com/tomvredeveld/wii-balance-board-recorder)
+
+Procedures to measure postural control with this software may be found in the PDF
+manual on GitHub: [https://github.com/tomvredeveld/wii-balance-board-recorder/blob/main/Manual%20Wii-Balance-Board-Recorder%20(v1.0.0).pdf](https://github.com/tomvredeveld/wii-balance-board-recorder/blob/main/Manual%20Wii-Balance-Board-Recorder%20(v1.0.0).pdf)
+
+### Parameters of Postural Control Analysis Tool
+For many clinicians, using the software to record the data should be feasible.
+However, afterwards you are presented with a `csv` data file. This is where
+things may become tricky: analyzing, writing code, this takes too much time for clinicians.
+
+Therefore an `RShiny` application was developed, which is here at this GitHub repository:
+[https://github.com/tomvredeveld/center-of-pressure-analysis-tool](https://github.com/tomvredeveld/center-of-pressure-analysis-tool)
+
+To test the application, you may find it online, here: [https://tomvredeveld.shinyapps.io/center-of-pressure-analysis-tool/](https://tomvredeveld.shinyapps.io/center-of-pressure-analysis-tool/) Be aware
+that you upload data to the 'shinyapps.io' website, for which I do not hold
+any responsibility regarding the safety and privacy of your data! 
+
+
+### Predicted Ellipse Area 95% for `R` Script
+Dr. P. Schubert and Dr. M. Kirschner wrote about the Predicted Ellipse Area 
+in 2014 in Gait & Posture. The code provided to calculate this meaningful parameter
+of postural control was written in `MatLab` code. However, to make it work in the
+`RShiny` application, I rewrote the code to work in `R`. The script can be found here:
+[https://github.com/tomvredeveld/predicted-ellipse-area](https://github.com/tomvredeveld/predicted-ellipse-area)
